@@ -1,8 +1,8 @@
-title: 日记
+title: 邦邦PaL.日记
 schema_version: 1
 kind: diary
 created_time: 1794493800000
-updated_time: 1795938307648
+updated_time: 1795962221166
 chapters:
 - id: 01a1d550-ba40-7c52-9f86-c9414242b55e
   title: 吃不吃苦
@@ -27,6 +27,54 @@ chapters:
   created_time: 1794838750857
   updated_time: 1794838915993
   date: 2024-11-11
+  chapters: []
+- id: 01a227b0-7a6d-7e10-860e-8ac86eca4b80
+  title: 2024-08-26
+  created_time: 1795962206829
+  updated_time: 1795962221166
+  date: 2024-08-26
+  chapters: []
+- id: 01a227ae-f6dc-7733-b06f-505ae35f49c1
+  title: 2024-04-16
+  created_time: 1795962107612
+  updated_time: 1795962133645
+  date: 2024-04-16
+  chapters: []
+- id: 01a227a8-d5fa-75e2-8547-4a6fc2d54f2e
+  title: 2024-01-24
+  created_time: 1795961705978
+  updated_time: 1795962091346
+  date: 2024-01-24
+  chapters: []
+- id: 01a227a7-7089-7363-a4b2-22ad27c01b0c
+  title: 2024-01-13
+  created_time: 1795961614473
+  updated_time: 1795961638972
+  date: 2024-01-13
+  chapters: []
+- id: 01a2279c-3c94-7550-a0e5-b28df9931057
+  title: 2024-01-09
+  created_time: 1795960880276
+  updated_time: 1795961612576
+  date: 2024-01-09
+  chapters: []
+- id: 01a2279c-7ad2-7181-a693-f65276c3de6e
+  title: 2024-01-01
+  created_time: 1795960896210
+  updated_time: 1795960898055
+  date: 2024-01-01
+  chapters: []
+- id: 01a2279e-68a0-7860-996b-fc368dbf3eee
+  title: 区分前台和后台，前端和后端
+  created_time: 1795961022624
+  updated_time: 1795961062239
+  date: 2023-12-29
+  chapters: []
+- id: 01a2279a-a579-71a1-a1cd-ec1d939f4b49
+  title: 个人网站和知识库
+  created_time: 1795960776057
+  updated_time: 1795961520638
+  date: 2023-12-27
   chapters: []
 - id: 01a1e4d4-ba7c-7902-90e2-7b6078c6cdff
   title: 关于知识库，我想要的是什么
