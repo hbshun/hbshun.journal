@@ -2,8 +2,14 @@ title: 邦邦PaL.日记
 schema_version: 1
 kind: diary
 created_time: 1794493800000
-updated_time: 1795962221166
+updated_time: 1796718963226
 chapters:
+- id: 01a24e94-6353-79f1-b075-a7224167f989
+  title: 2026-12-07
+  created_time: 1796614677330
+  updated_time: 1796718963226
+  date: 2026-12-07
+  chapters: []
 - id: 01a1d550-ba40-7c52-9f86-c9414242b55e
   title: 吃不吃苦
   created_time: 1794580200000
