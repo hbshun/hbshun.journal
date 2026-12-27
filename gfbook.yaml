@@ -2,8 +2,20 @@ title: 邦邦PaL.日记
 schema_version: 1
 kind: diary
 created_time: 1794493800000
-updated_time: 1796718963226
+updated_time: 1798012800000
 chapters:
+- id: 01a2b7e0-1a70-77ac-8693-37e4af64c1a0
+  title: 2026-12-27 习惯打卡
+  created_time: 1798012800000
+  updated_time: 1798012800000
+  date: 2026-12-27
+  chapters: []
+- id: 01a2b7e0-1a70-77ad-8693-37e4af64c1a0
+  title: 习惯重建计划
+  created_time: 1798012800000
+  updated_time: 1798012800000
+  date: 2026-12-27
+  chapters: []
 - id: 01a24e94-6353-79f1-b075-a7224167f989
   title: 2026-12-07
   created_time: 1796614677330
