@@ -2,10 +2,46 @@ title: 邦邦PaL.日记
 schema_version: 1
 kind: diary
 created_time: 1794493800000
-updated_time: 1798012800000
+updated_time: 1798204800000
 chapters:
+- id: 01a2c000-0000-7000-8000-000000000003
+  title: 2027-01-01 健身年终目标
+  created_time: 1798204800000
+  updated_time: 1798204800000
+  date: 2027-01-01
+  chapters: []
+- id: 01a2c000-0000-7000-8000-000000000002
+  title: 2027-01-01 新年目标
+  created_time: 1798204800000
+  updated_time: 1798204800000
+  date: 2027-01-01
+  chapters: []
+- id: 01a2cceb-6d61-721c-86da-c210aab2f655
+  title: 长期任务：运动
+  created_time: 1798734310753
+  updated_time: 1798734310753
+  date: 2027-01-01
+  chapters: []
+- id: 01a2cceb-6d61-721c-86da-c2114d1190a5
+  title: 长期任务：英语
+  created_time: 1798734310753
+  updated_time: 1798734310753
+  date: 2027-01-01
+  chapters: []
+- id: 01a2cceb-6d61-721c-86da-c21213419543
+  title: 长期任务：表达
+  created_time: 1798734310753
+  updated_time: 1798734310753
+  date: 2027-01-01
+  chapters: []
+- id: 01a2c000-0000-7000-8000-000000000001
+  title: 2026-12-31 新年这一天
+  created_time: 179820480000
+  updated_time: 1798204800000
+  date: 2026-12-31
+  chapters: []
 - id: 01a2b800-0000-7000-8000-000000000002
-  title: 每日习惯记录模板
+  title: 2026-12-27 习惯记录
   created_time: 1798012800000
   updated_time: 1798012800000
   date: 2026-12-27
